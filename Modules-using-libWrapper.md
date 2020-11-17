@@ -11,3 +11,7 @@ Use the "Notes" column for anything else you might want to highlight.
 | [ruipin](https://github.com/ruipin) | [Token Animation Tools](https://foundryvtt.com/packages/token-animation-tools/) | Shim | |
 | [ruipin](https://github.com/ruipin) | [Navbar Tweaks](https://foundryvtt.com/packages/navbar-tweaks/) | Shim | |
 | [ruipin](https://github.com/ruipin) | [Better Text Drawings](https://foundryvtt.com/packages/better-text-drawings/) | Shim | |
+| [ardittristan](https://github.com/ardittristan) | [lib - ColorSettings](https://foundryvtt.com/packages/colorsettings/) | No | |
+| [ardittristan](https://github.com/ardittristan) | [5e-Sheet Resources Plus](https://foundryvtt.com/packages/resourcesplus/) | No | |
+| [itamarcu](https://github.com/itamarcu) | [Zoom/Pan Options](https://foundryvtt.com/packages/zoom-pan-options/) | Shim | |
+| [ElfFriend-DnD](https://github.com/ElfFriend-DnD) | [Token Owner Selection Tweak](https://github.com/ElfFriend-DnD/foundryvtt-tokenOwnerSelectionTweak) | Shim | Deprecated since FVTT 0.7.1 |
