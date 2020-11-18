@@ -1,4 +1,4 @@
-This is an open list of modules that use libWrapper. It can serve as a source of examples for module developers thinking of implementing libWrapper support in their library, but also as a repository of modules that can be used to validate libWrapper functionality after updates.
+This is an open list of modules that use libWrapper. It can serve as a source of examples for module developers thinking of implementing libWrapper support for their module(s), but also as a repository of modules that can be used to validate libWrapper functionality after updates.
 
 If you use libWrapper in your module, please edit this page to add a link to it!
 
