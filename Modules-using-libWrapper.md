@@ -15,3 +15,4 @@ Use the "Notes" column for anything else you might want to highlight.
 | [ardittristan](https://github.com/ardittristan) | [5e-Sheet Resources Plus](https://foundryvtt.com/packages/resourcesplus/) | No | |
 | [itamarcu](https://github.com/itamarcu) | [Zoom/Pan Options](https://foundryvtt.com/packages/zoom-pan-options/) | Shim | |
 | [ElfFriend-DnD](https://github.com/ElfFriend-DnD) | [Token Owner Selection Tweak](https://github.com/ElfFriend-DnD/foundryvtt-tokenOwnerSelectionTweak) | Shim | Deprecated since FVTT 0.7.1 |
+| [dev7355608](https://github.com/dev7355608) | [Perfect Vision](https://github.com/dev7355608/perfect-vision) | No | |
