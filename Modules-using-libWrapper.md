@@ -18,3 +18,4 @@ Use the "Notes" column for anything else you might want to highlight.
 | [dev7355608](https://github.com/dev7355608) | [Perfect Vision](https://github.com/dev7355608/perfect-vision) | No | |
 | [sPOiDar](https://github.com/sPOiDar) | [Better Target](https://github.com/sPOiDar/fvtt-module-better-target) | Yes | |
 | [exitalterego](https://github.com/exitalterego) | [Designer Doors](https://github.com/Exitalterego/designerdoors) | Shim | |
+| [fyorl](https://bitbucket.org/Fyorl/) | [Easy Target](https://bitbucket.org/Fyorl/easy-target) | No | |
