@@ -19,3 +19,4 @@ Use the "Notes" column for anything else you might want to highlight.
 | [sPOiDar](https://github.com/sPOiDar) | [Better Target](https://github.com/sPOiDar/fvtt-module-better-target) | Yes | |
 | [exitalterego](https://github.com/exitalterego) | [Designer Doors](https://github.com/Exitalterego/designerdoors) | Shim | |
 | [fyorl](https://bitbucket.org/Fyorl/) | [Easy Target](https://bitbucket.org/Fyorl/easy-target) | No | |
+| [jegasus](https://github.com/jegasus) | [Scene Clicker](https://github.com/jegasus/scene-clicker) | Shim | |
