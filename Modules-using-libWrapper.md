@@ -20,3 +20,4 @@ Use the "Notes" column for anything else you might want to highlight.
 | [exitalterego](https://github.com/exitalterego) | [Designer Doors](https://github.com/Exitalterego/designerdoors) | Shim | |
 | [fyorl](https://bitbucket.org/Fyorl/) | [Easy Target](https://bitbucket.org/Fyorl/easy-target) | No | |
 | [jegasus](https://github.com/jegasus) | [Scene Clicker](https://github.com/jegasus/scene-clicker) | Shim | |
+| [tposney](https://gitlab.com/tposney) | [Midi QOL](https://gitlab.com/tposney/midi-qol) | No | |
