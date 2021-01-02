@@ -23,3 +23,4 @@ Use the "Notes" column for anything else you might want to highlight.
 | [jegasus](https://github.com/jegasus) | [Journal Scaler](https://github.com/jegasus/journal-scaler) | Shim | |
 | [tposney](https://gitlab.com/tposney) | [Midi QOL](https://gitlab.com/tposney/midi-qol) | No | |
 | [tposney](https://gitlab.com/tposney) | [DAE](https://gitlab.com/tposney/dae) | No | |
+| [Oromis](https://github.com/Oromis) | [Touch VTT](https://github.com/Oromis/touch-vtt) | Shim | |
