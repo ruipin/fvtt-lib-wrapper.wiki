@@ -21,6 +21,7 @@ Use the "Notes" column for anything else you might want to highlight.
 | [fyorl](https://bitbucket.org/Fyorl/) | [Easy Target](https://bitbucket.org/Fyorl/easy-target) | No | |
 | [jegasus](https://github.com/jegasus) | [Scene Clicker](https://github.com/jegasus/scene-clicker) | Shim | |
 | [jegasus](https://github.com/jegasus) | [Journal Scaler](https://github.com/jegasus/journal-scaler) | Shim | |
+| [jegasus](https://github.com/jegasus) | [Chat Log Scaler](https://github.com/jegasus/chatlog-scaler) | Shim | |
 | [tposney](https://gitlab.com/tposney) | [Midi QOL](https://gitlab.com/tposney/midi-qol) | No | |
 | [tposney](https://gitlab.com/tposney) | [DAE](https://gitlab.com/tposney/dae) | No | |
 | [Oromis](https://github.com/Oromis) | [Touch VTT](https://github.com/Oromis/touch-vtt) | Shim | |
