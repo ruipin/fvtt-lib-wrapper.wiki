@@ -25,3 +25,4 @@ Use the "Notes" column for anything else you might want to highlight.
 | [tposney](https://gitlab.com/tposney) | [Midi QOL](https://gitlab.com/tposney/midi-qol) | No | |
 | [tposney](https://gitlab.com/tposney) | [DAE](https://gitlab.com/tposney/dae) | No | |
 | [Oromis](https://github.com/Oromis) | [Touch VTT](https://github.com/Oromis/touch-vtt) | Shim | |
+| [cdverrett94](https://github.com/cdverrett94) | [Rounded Distance for Measured Templates](https://github.com/cdverrett94/rounded-distance-for-measured-templates) | No | |
