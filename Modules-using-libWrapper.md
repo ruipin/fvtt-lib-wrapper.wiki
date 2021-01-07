@@ -28,3 +28,4 @@ Use the "Notes" column for anything else you might want to highlight.
 | [cdverrett94](https://github.com/cdverrett94) | [Rounded Distance for Measured Templates](https://github.com/cdverrett94/rounded-distance-for-measured-templates) | No | |
 | [DJ Addi](https://gitlab.com/DJ.Addi) | [Status Icon Counters](https://gitlab.com/woodentavern/status-icon-counters) | No | >= 2.0.2 |
 | [DJ Addi](https://gitlab.com/DJ.Addi) | [Bar Brawl](https://gitlab.com/woodentavern/foundryvtt-bar-brawl) | No | >= 1.2.0 |
+| [NerfViking](https://gitlab.com/NerfViking) | [Macro Icons](https://gitlab.com/NerfViking/macro-icons) | Yes | |
