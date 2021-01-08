@@ -30,3 +30,4 @@ Use the "Notes" column for anything else you might want to highlight.
 | [DJ Addi](https://gitlab.com/DJ.Addi) | [Bar Brawl](https://gitlab.com/woodentavern/foundryvtt-bar-brawl) | No | >= 1.2.0 |
 | [NerfViking](https://gitlab.com/NerfViking) | [Macro Icons](https://gitlab.com/NerfViking/macro-icons) | Yes | |
 | [itamarcu](https://github.com/itamarcu) | [Roll from Compendium](https://github.com/itamarcu/roll-from-compendium) | Yes | |
+| [itamarcu](https://github.com/itamarcu) | [Alternative Rotation](https://github.com/itamarcu/AlternativeRotation) | Yes | |
