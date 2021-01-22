@@ -31,3 +31,4 @@ Use the "Notes" column for anything else you might want to highlight.
 | [NerfViking](https://gitlab.com/NerfViking) | [Macro Icons](https://gitlab.com/NerfViking/macro-icons) | Yes | |
 | [itamarcu](https://github.com/itamarcu) | [Roll from Compendium](https://github.com/itamarcu/roll-from-compendium) | Yes | |
 | [itamarcu](https://github.com/itamarcu) | [Alternative Rotation](https://github.com/itamarcu/AlternativeRotation) | Yes | |
+| [cole](https://github.com/schultzcole) | [Skill Customization for D&D5e](https://github.com/schultzcole/FVTT-Skill-Customization-5e) | Shim | |
