@@ -35,3 +35,4 @@ Use the "Notes" column for anything else you might want to highlight.
 | [cole](https://github.com/schultzcole) | [Minimal Rolling Enhancements for D&D5e](https://github.com/schultzcole/FVTT-Minimal-Rolling-Enhancements-DND5E) | Shim | |
 | [cole](https://github.com/schultzcole) | [Long Rest HD Healing for D&D5e](https://github.com/schultzcole/FVTT-Long-Rest-HD-Healing-5e) | Shim | |
 | [BadIdeasBureau](https://github.com/BadIdeasBureau) | [Compendium Scene Viewer](https://github.com/BadIdeasBureau/scene-viewer) | No | For right click context menu option |
+| [eclarke12](https://github.com/eclarke12) | [PinCushion](https://github.com/death-save/pin-cushion) | Shim | | 
