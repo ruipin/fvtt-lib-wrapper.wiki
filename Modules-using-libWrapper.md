@@ -7,7 +7,7 @@ Use the "Notes" column for anything else you might want to highlight.
 
 | Author(s) | Module | Required | Notes |
 | --------- | ------ | -------- |----- |
-| [ruipin](https://github.com/ruipin) | [Token Vision Tweaks](https://foundryvtt.com/packages/token-vision-tweaks/) | Shim | |
+| [ruipin](https://github.com/ruipin) | [Token Vision Tweaks](https://foundryvtt.com/packages/token-vision-tweaks/) | Shim | Deprecated since Foundry 0.8.x |
 | [ruipin](https://github.com/ruipin) | [Token Animation Tools](https://foundryvtt.com/packages/token-animation-tools/) | Shim | |
 | [ruipin](https://github.com/ruipin) | [Navbar Tweaks](https://foundryvtt.com/packages/navbar-tweaks/) | Shim | |
 | [ruipin](https://github.com/ruipin) | [Better Text Drawings](https://foundryvtt.com/packages/better-text-drawings/) | Shim | |
