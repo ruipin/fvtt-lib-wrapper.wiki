@@ -39,4 +39,5 @@ Use the "Notes" column for anything else you might want to highlight.
 | [eclarke12](https://github.com/eclarke12) / [ethaks](https://github.com/ethaks) | [Pin Cushion](https://github.com/death-save/pin-cushion) | Shim | Note creation and updating | 
 | [David-Zvekic](https://github.com/David-Zvekic) | [Your Tokens Visible](https://foundryvtt.com/packages/TokensVisible/) | Shim | Token Vision, performance enhancements and bugfixes|
 | [manuelVo](https://github.com/manuelVo) | [Smart Doors](https://github.com/manuelVo/foundryvtt-smart-doors) | Shim |
-| [Kandashi](https://github.com/kandashi) | [Border Control](https://github.com/kandashi/Border-Control) | Shim | Conflict with Better Target
+| [Kandashi](https://github.com/kandashi) | [Border Control](https://github.com/kandashi/Border-Control) | Shim | Conflict with Better Target |
+| [trdischat](https://github.com/trdischat) | [Less Fog](https://foundryvtt.com/packages/lessfog) | Shim |  |
