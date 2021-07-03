@@ -41,3 +41,6 @@ Use the "Notes" column for anything else you might want to highlight.
 | [manuelVo](https://github.com/manuelVo) | [Smart Doors](https://github.com/manuelVo/foundryvtt-smart-doors) | Shim |
 | [Kandashi](https://github.com/kandashi) | [Border Control](https://github.com/kandashi/Border-Control) | Shim | Conflict with Better Target |
 | [trdischat](https://github.com/trdischat) | [Less Fog](https://foundryvtt.com/packages/lessfog) | Shim |  |
+| [Erceron](https://github.com/earlSt1) | [Compendium Folders](https://github.com/earlSt1/vtt-compendium-folders) | Shim |  |
+| [Erceron](https://github.com/earlSt1) | [Macro Folders](https://github.com/earlSt1/vtt-macro-folders) | Shim |  |
+| [Erceron](https://github.com/earlSt1) | [Custom Nameplates](https://github.com/earlSt1/vtt-custom-nameplates) | Shim |  |
