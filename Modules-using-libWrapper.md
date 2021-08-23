@@ -45,3 +45,4 @@ Use the "Notes" column for anything else you might want to highlight.
 | [Erceron](https://github.com/earlSt1) | [Macro Folders](https://github.com/earlSt1/vtt-macro-folders) | Shim |  |
 | [Erceron](https://github.com/earlSt1) | [Custom Nameplates](https://github.com/earlSt1/vtt-custom-nameplates) | Shim |  |
 | [Stendarpaval](https://github.com/Stendarpaval) | [Mob Attack Tool](https://github.com/Stendarpaval/mob-attack-tool) | Shim | |
+| [Surge](https://github.com/surged20) | [Wildjammer](https://github.com/surged20/wjmais) | Yes | |
