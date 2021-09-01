@@ -47,3 +47,4 @@ Use the "Notes" column for anything else you might want to highlight.
 | [Stendarpaval](https://github.com/Stendarpaval) | [Mob Attack Tool](https://github.com/Stendarpaval/mob-attack-tool) | Shim | |
 | [Surge](https://github.com/surged20) | [Wildjammer](https://github.com/surged20/wjmais) | Yes | |
 | [arcanist](https://github.com/arcanistzed) | [SCS](https://github.com/arcanistzed/scs) | Shim | |
+| [ElfFriend-DnD](https://github.com/ElfFriend-DnD) | [🧙 Developer Mode](https://github.com/League-of-Foundry-Developers/foundryvtt-devMode) | Shim | |
