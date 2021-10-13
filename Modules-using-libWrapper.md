@@ -48,3 +48,4 @@ Use the "Notes" column for anything else you might want to highlight.
 | [Surge](https://github.com/surged20) | [Wildjammer](https://github.com/surged20/wjmais) | Yes | |
 | [arcanist](https://github.com/arcanistzed) | [SCS](https://github.com/arcanistzed/scs) | Shim | |
 | [ElfFriend-DnD](https://github.com/ElfFriend-DnD) | [🧙 Developer Mode](https://github.com/League-of-Foundry-Developers/foundryvtt-devMode) | Shim | |
+| [ghost](https://git.f3l.de/ghost) | [Darkness Dependent Vision](https://git.f3l.de/ghost/darkness-dependent-vision) | Shim |
