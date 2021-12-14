@@ -15,6 +15,8 @@ Use the "Notes" column for anything else you might want to highlight.
 | [ardittristan](https://github.com/ardittristan) | [5e-Sheet Resources Plus](https://foundryvtt.com/packages/resourcesplus/) | No | |
 | [itamarcu](https://github.com/itamarcu) | [Zoom/Pan Options](https://foundryvtt.com/packages/zoom-pan-options/) | Shim | |
 | [ElfFriend-DnD](https://github.com/ElfFriend-DnD) | [Token Owner Selection Tweak](https://github.com/ElfFriend-DnD/foundryvtt-tokenOwnerSelectionTweak) | Shim | Deprecated since FVTT 0.7.1 |
+| [ElfFriend-DnD](https://github.com/ElfFriend-DnD) | [More Hooks D&D5e](https://github.com/ElfFriend-DnD/foundryvtt-more-hooks-5e) | Yes | |
+| [ElfFriend-DnD](https://github.com/ElfFriend-DnD) | [🧙 Developer Mode](https://github.com/League-of-Foundry-Developers/foundryvtt-devMode) | Shim | |
 | [dev7355608](https://github.com/dev7355608) | [Perfect Vision](https://github.com/dev7355608/perfect-vision) | No | |
 | [sPOiDar](https://github.com/sPOiDar) | [Better Target](https://github.com/sPOiDar/fvtt-module-better-target) | Yes | |
 | [exitalterego](https://github.com/exitalterego) | [Designer Doors](https://github.com/Exitalterego/designerdoors) | Shim | |
@@ -47,5 +49,4 @@ Use the "Notes" column for anything else you might want to highlight.
 | [Stendarpaval](https://github.com/Stendarpaval) | [Mob Attack Tool](https://github.com/Stendarpaval/mob-attack-tool) | Shim | |
 | [Surge](https://github.com/surged20) | [Wildjammer](https://github.com/surged20/wjmais) | Yes | |
 | [arcanist](https://github.com/arcanistzed) | [SCS](https://github.com/arcanistzed/scs) | Shim | |
-| [ElfFriend-DnD](https://github.com/ElfFriend-DnD) | [🧙 Developer Mode](https://github.com/League-of-Foundry-Developers/foundryvtt-devMode) | Shim | |
 | [ghost](https://git.f3l.de/ghost) | [Darkness Dependent Vision](https://git.f3l.de/ghost/darkness-dependent-vision) | Shim |
