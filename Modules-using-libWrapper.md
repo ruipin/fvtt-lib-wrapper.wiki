@@ -24,9 +24,9 @@ Use the "Notes" column for anything else you might want to highlight.
 | [jegasus](https://github.com/jegasus) | [Scene Clicker](https://github.com/jegasus/scene-clicker) | Shim | |
 | [jegasus](https://github.com/jegasus) | [Journal Scaler](https://github.com/jegasus/journal-scaler) | Shim | |
 | [jegasus](https://github.com/jegasus) | [Chat Log Scaler](https://github.com/jegasus/chatlog-scaler) | Shim | |
-| [tposney](https://gitlab.com/tposney) | [Midi QOL](https://gitlab.com/tposney/midi-qol) | Shim | |
-| [tposney](https://gitlab.com/tposney) | [DAE](https://gitlab.com/tposney/dae) | Shim | |
-| [tposney](https://gitlab.com/tposney) | [times-up](https://gitlab.com/tposney/times-up) | Shim | |
+| [tposney](https://gitlab.com/tposney) | [Midi QOL](https://gitlab.com/tposney/midi-qol) | Yes | |
+| [tposney](https://gitlab.com/tposney) | [DAE](https://gitlab.com/tposney/dae) | Yes | |
+| [tposney](https://gitlab.com/tposney) | [times-up](https://gitlab.com/tposney/times-up) | Yes | |
 | [Oromis](https://github.com/Oromis) | [Touch VTT](https://github.com/Oromis/touch-vtt) | Shim | |
 | [cdverrett94](https://github.com/cdverrett94) | [Rounded Distance for Measured Templates](https://github.com/cdverrett94/rounded-distance-for-measured-templates) | No | |
 | [DJ Addi](https://gitlab.com/DJ.Addi) | [Status Icon Counters](https://gitlab.com/woodentavern/status-icon-counters) | No | >= 2.0.2 |
