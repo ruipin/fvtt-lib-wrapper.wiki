@@ -50,4 +50,4 @@ Use the "Notes" column for anything else you might want to highlight.
 | [Surge](https://github.com/surged20) | [Wildjammer](https://github.com/surged20/wjmais) | Yes | |
 | [arcanist](https://github.com/arcanistzed) | [SCS](https://github.com/arcanistzed/scs) | Shim | |
 | [ghost](https://git.f3l.de/ghost) | [Darkness Dependent Vision](https://git.f3l.de/ghost/darkness-dependent-vision) | Shim |
-| [SebaSOFT](https://github.com/SebaSOFT) | [Walls Have Ears](https://github.com/SebaSOFT/walls-have-ears) | Shim | Required for dynamic muffling in v13+ |
+| [SebaSOFT](https://github.com/SebaSOFT) | [Walls Have Ears](https://github.com/SebaSOFT/walls-have-ears) | Shim | Required for dynamic muffling in v13+ door sounds |
